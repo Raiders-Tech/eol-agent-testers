@@ -25,7 +25,7 @@ Your typing tool sends ASCII only: type Latin text, numbers and emails.
 A parent whose child (a test student) is linked to their account.
 
 ## Account
-Email `qa-guardian@example.com`, password `EolTesters-2026!`.
+Email `qa-guardian@example.com`, password `EolTesters2026!`.
 Sign in with these only. Do not change the password or the email.
 
 ## Sandbox (the only things you may change)

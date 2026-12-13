@@ -26,7 +26,7 @@ A secondary-school student who already has an account and is enrolled in one
 course.
 
 ## Account
-Email `qa-student@example.com`, password `EolTesters-2026!`.
+Email `qa-student@example.com`, password `EolTesters2026!`.
 Sign in with these only. Do not change the password or the email.
 
 ## Sandbox (the only things you may change)

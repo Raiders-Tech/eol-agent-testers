@@ -26,7 +26,7 @@ A secondary-school student with an account who wants a weekly study plan.
 The study plan is the most important part of this run: it must work.
 
 ## Account
-Email `qa-student2@example.com`, password `EolTesters-2026!`.
+Email `qa-student2@example.com`, password `EolTesters2026!`.
 Sign in with these only. Do not change the password or the email.
 
 ## Sandbox (the only things you may change)
