@@ -35,6 +35,7 @@ options), your own invite code. Never pay: on any payment screen, look, then
 go back. Do not revoke devices, do not delete the account.
 
 ## Your goal, as your persona
+Round 2: last time the phone stopped before goals 5 to 8. Do goals 1 to 3, then 5 to 8, then 4. Each session card now has a ⋮ key to move it to another day.
 1. Sign in. Open the Plan tab and fill in the study preferences form, every
    page: subjects (pick 3 or more), how hard each is, how you study each,
    hours per day, subjects per day, a light day, a day off. Generate the plan.
