@@ -140,14 +140,15 @@ jobs:
         if: inputs.source_repo != ''
         with:
           repository: ${{ inputs.source_repo }}
+          ssh-key: ${{ secrets.SOURCE_REPO_SSH_KEY }}   # EOL: read-only deploy key on the private app repo
           ref: ${{ inputs.ref }}
           token: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}   # the secret only for a private app repo
           path: src
           persist-credentials: false
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - uses: actions/setup-java@v4
-        with: { distribution: temurin, java-version: "17" }
+      - uses: actions/setup-java@v4   # EOL: AGP 9.3 / Gradle 9.5 need JDK 21
+        with: { distribution: temurin, java-version: "21" }
       - uses: gradle/actions/setup-gradle@v4   # Gradle cache between runs
         with: { cache-read-only: false }
       - uses: actions/cache@v4
@@ -201,6 +202,7 @@ jobs:
         if: inputs.source_repo != ''
         with:
           repository: ${{ inputs.source_repo }}
+          ssh-key: ${{ secrets.SOURCE_REPO_SSH_KEY }}   # EOL: read-only deploy key on the private app repo
           ref: ${{ inputs.ref }}
           token: ${{ secrets.SOURCE_REPO_TOKEN || github.token }}   # the secret only for a private app repo
           path: src
