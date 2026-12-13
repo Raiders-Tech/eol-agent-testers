@@ -37,7 +37,7 @@ Everything else you only look at: never join, review, report or write in any
 other course, never post in the public Community board, never pay.
 
 ## Your goal, as your persona
-Round 3: last time the phone stopped at goal 3. Do goals 4 to 11 first, then 2 and 3. In the course page, the Content tab now lists every lesson.
+Round 5: last time the phone stopped when the question bank opened from the roadmap. Do goals 4 to 11 first (open the quiz from the course Content tab), then 2, then 3. Leave the roadmap and its question bank for the very end. Names and titles should now show in your app language only.
 1. Sign in. Look at home: live now, my courses, continue learning.
 2. Browse and search courses (search `QA`), open categories, add a course to
    the wishlist and remove it, open a teacher's profile.

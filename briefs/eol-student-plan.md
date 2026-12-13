@@ -35,7 +35,7 @@ options), your own invite code. Never pay: on any payment screen, look, then
 go back. Do not revoke devices, do not delete the account.
 
 ## Your goal, as your persona
-Round 3: last time the phone stopped when the student card (goal 7) opened. Do goals 1 to 3, then 4, 5, 6, 8, and goal 7 last.
+Round 5: the day off and light days are now the first questions on the last form page. The number next to each subject in the advice is your level. Do goals 1 to 6, then 8, and goal 7 last.
 1. Sign in. Open the Plan tab and fill in the study preferences form, every
    page: subjects (pick 3 or more), how hard each is, how you study each,
    hours per day, subjects per day, a light day, a day off. Generate the plan.

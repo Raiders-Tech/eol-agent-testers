@@ -18,6 +18,9 @@ say "coming soon" — they are switched off on purpose. The study plan is the
 exception: it must work. Lesson, quiz and result screens block screenshots
 (read them through the accessibility tree). A camera "focus insights" prompt
 on the first video is expected (choose "Not now").
+Also known, for parents: the weekly report covers the last finished week and
+comes out on Friday evening; a remote session counts as attended only after 75%
+of it was watched; your own chat messages sit at the end side.
 
 Your typing tool sends ASCII only: type Latin text, numbers and emails.
 
@@ -34,6 +37,7 @@ child's `QA` course. Do not stop following your child, do not add or remove
 children, do not book or start a meeting, never pay.
 
 ## Your goal, as your persona
+Round 5: last time the phone stopped when the devices screen opened. Do goals 1 to 4, then 5 without devices, then 6, and open devices at the very end. Quiz and absence entries should now name the quiz or session.
 1. Sign in. Home: your child, the switcher, what the child did lately.
 2. Attendance, reports, history and timeline of your child.
 3. Your child's courses and quiz results.
