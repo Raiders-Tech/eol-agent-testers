@@ -33,7 +33,6 @@ you to sign in, note it, then go back.
 You only look. Do not send the support form, do not post anything.
 
 ## Your goal, as your persona
-Round 2: last time the phone stopped before goal 5. Do goal 5 first, then goals 1 to 4.
 1. Go through the onboarding slides, then browse as a guest.
 2. Home: banners, categories, popular courses, top teachers. Open a teacher's
    profile and a course's details (contents, reviews). Try to play a lesson.
