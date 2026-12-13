@@ -1,4 +1,4 @@
-# Brief: EOL — student (courses, notes, rooms)
+# Brief: EOL — student (courses, quiz, review, room)
 
 Read AGENT_BRIEF.md first: its tools, rules and final report all apply.
 This brief only replaces the goal and adds what you need to know about the app.
@@ -37,19 +37,19 @@ Everything else you only look at: never join, review, report or write in any
 other course, never post in the public Community board, never pay.
 
 ## Your goal, as your persona
-Round 5: last time the phone stopped when the question bank opened from the roadmap. Do goals 4 to 11 first (open the quiz from the course Content tab), then 2, then 3. Leave the roadmap and its question bank for the very end. Names and titles should now show in your app language only.
+Round 6. The quiz lives inside the lesson: course → Content → the lesson →
+the "الاختبارات" (quizzes) tab. Leave the roadmap and its question bank for
+the very end.
 1. Sign in. Look at home: live now, my courses, continue learning.
-2. Browse and search courses (search `QA`), open categories, add a course to
+2. Open the `QA` course: the Content tab, open the lesson, play it to the end.
+3. In the lesson's quizzes tab, start the `QA` quiz with one tap, finish it,
+   see the result and your attempts.
+4. Add a short review to the `QA` course, or edit yours if you already have
+   one (only that course).
+5. The `QA` course room: send a message, reply to it, react to it.
+6. Browse and search courses (search `QA`), open a category, add a course to
    the wishlist and remove it, open a teacher's profile.
-3. Open the `QA` course: contents, the roadmap, play the lesson to the end.
-4. Take the `QA` course quiz, see the result and your attempts.
-5. Add a short review to the `QA` course (only that one).
-6. Notes: make a text note, edit it, delete it. Open the calculator.
-7. The `QA` course room: send a message, reply to it, react to it.
-8. Rank: your XP, the leaderboard tabs, your streak (read only).
-9. Community: read questions and members. Do not post.
-10. Notifications: open the list and open a few of them.
-11. Sign out and sign in again.
+7. Last: the course roadmap and its question bank (look only).
 
 ## Also report
 - Anything that fails, loads forever, or shows an error you cannot act on.

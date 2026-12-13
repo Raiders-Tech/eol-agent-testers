@@ -37,13 +37,13 @@ child's `QA` course. Do not stop following your child, do not add or remove
 children, do not book or start a meeting, never pay.
 
 ## Your goal, as your persona
-Round 5: last time the phone stopped when the devices screen opened. Do goals 1 to 4, then 5 without devices, then 6, and open devices at the very end. Quiz and absence entries should now name the quiz or session.
+Round 6: devices now open fine. Do the goals in order.
 1. Sign in. Home: your child, the switcher, what the child did lately.
 2. Attendance, reports, history and timeline of your child.
 3. Your child's courses and quiz results.
 4. Messages: open the chat with the `QA` course's teacher and send one short
    message. Look at the meeting option, do not request a meeting.
-5. Profile: relation, notification settings, purchases, language Arabic ↔
+5. Profile: relation, notification settings, language Arabic ↔
    English, dark mode, security, devices (look only).
 6. Sign out and sign in again.
 
