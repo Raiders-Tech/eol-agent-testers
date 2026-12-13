@@ -37,7 +37,7 @@ Everything else you only look at: never join, review, report or write in any
 other course, never post in the public Community board, never pay.
 
 ## Your goal, as your persona
-Round 6. The quiz lives inside the lesson: course → Content → the lesson →
+Round 7. The quiz lives inside the lesson: course → Content → the lesson →
 the "الاختبارات" (quizzes) tab. Leave the roadmap and its question bank for
 the very end.
 1. Sign in. Look at home: live now, my courses, continue learning.
