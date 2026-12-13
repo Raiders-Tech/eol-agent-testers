@@ -41,6 +41,8 @@ elif [ "$1" = "exec-out" ] && [ "$2" = "cat" ]; then
   cat "$FAKE_XML"
 elif [ "$1" = "shell" ] && [ "$2" = "wm" ] && [ "$3" = "density" ]; then
   echo "Physical density: 420"
+elif [ "$1" = "shell" ] && [ "$2" = "wm" ] && [ "$3" = "size" ]; then
+  echo "Physical size: 1080x2400"
 fi
 """
 
@@ -85,6 +87,33 @@ class AndroidScreenElements(unittest.TestCase):
         )
 
     @unittest.skipUnless(HAS_PIL, "Pillow is not installed")
+    def test_secure_screen_still_lists_elements(self):
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            bin_dir = tmp / "bin"
+            bin_dir.mkdir()
+            adb_bin = bin_dir / "adb"
+            adb_bin.write_text(FAKE_ADB, encoding="utf-8")
+            adb_bin.chmod(0o755)
+            empty_png = tmp / "in.png"
+            empty_png.write_bytes(b"")
+            fake_xml = tmp / "ui.xml"
+            fake_xml.write_text(SAMPLE_XML, encoding="utf-8")
+            out_dir = tmp / "out"
+            env = dict(os.environ, PATH=f"{bin_dir}:{os.environ['PATH']}",
+                       RUNNER_TEMP=str(tmp), FAKE_PNG=str(empty_png), FAKE_XML=str(fake_xml))
+            env.pop("COLOR_FILTER", None)
+            env.pop("ECR_ACTION_LOG", None)
+            done = subprocess.run(
+                [sys.executable, str(ROOT / "scripts/android/screen.py"), str(out_dir), "01"],
+                cwd=ROOT, env=env, capture_output=True, text=True, check=False,
+            )
+            self.assertEqual(done.returncode, 0, done.stderr)
+            self.assertIn("blocks screenshots", done.stdout)
+            self.assertIn('- button "Continue" centre=(540,1880)', done.stdout)
+            self.assertFalse((out_dir / "01.png").exists())
+            self.assertTrue((out_dir / "01.xml").exists())
+
     def test_cli_with_stub_adb(self):
         with tempfile.TemporaryDirectory() as td:
             tmp = Path(td)

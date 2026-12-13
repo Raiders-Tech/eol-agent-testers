@@ -35,6 +35,7 @@ never write in any course room, never join or pay for a course, never change
 your study plan.
 
 ## Your goal, as your persona
+Your name in the app is "طالب اختبار تاني QA". The leaderboard row "طالب اختبار QA" is a different account, not you.
 1. Sign in. Notes: make a text note, edit it, delete it. Open the calculator
    and do one sum.
 2. Rank: your points, the leaderboard tabs, your streak (read only).
