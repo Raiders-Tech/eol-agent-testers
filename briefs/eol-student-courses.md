@@ -37,9 +37,9 @@ Everything else you only look at: never join, review, report or write in any
 other course, never post in the public Community board, never pay.
 
 ## Your goal, as your persona
-Round 7. The quiz lives inside the lesson: course → Content → the lesson →
+Round 8. The quiz lives inside the lesson: course → Content → the lesson →
 the "الاختبارات" (quizzes) tab. Leave the roadmap and its question bank for
-the very end.
+the very end. The quiz screen blocks screenshots: screen.py now lists its elements anyway, read it that way.
 1. Sign in. Look at home: live now, my courses, continue learning.
 2. Open the `QA` course: the Content tab, open the lesson, play it to the end.
 3. In the lesson's quizzes tab, start the `QA` quiz with one tap, finish it,

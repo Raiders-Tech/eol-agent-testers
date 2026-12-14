@@ -37,7 +37,7 @@ child's `QA` course. Do not stop following your child, do not add or remove
 children, do not book or start a meeting, never pay.
 
 ## Your goal, as your persona
-Round 6: devices now open fine. Do the goals in order.
+Round 8: do the goals in order. An absent remote session should now say how long was watched.
 1. Sign in. Home: your child, the switcher, what the child did lately.
 2. Attendance, reports, history and timeline of your child.
 3. Your child's courses and quiz results.

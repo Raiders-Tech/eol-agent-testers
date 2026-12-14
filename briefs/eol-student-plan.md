@@ -35,7 +35,7 @@ options), your own invite code. Never pay: on any payment screen, look, then
 go back. Do not revoke devices, do not delete the account.
 
 ## Your goal, as your persona
-Round 7: the number next to each subject in the advice is now the difficulty you entered, and the day's coach tip should be about that day's subjects. Do goals 1 to 6, then 8, and goal 7 (student card) last.
+Round 8: screens that block screenshots (the student card) now list their elements instead of failing; read them that way. Do goals 1 to 6, then 8, and goal 7 last.
 1. Sign in. Open the Plan tab and fill in the study preferences form, every
    page: subjects (pick 3 or more), how hard each is, how you study each,
    hours per day, subjects per day, a light day, a day off. Generate the plan.
